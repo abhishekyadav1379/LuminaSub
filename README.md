@@ -27,8 +27,8 @@
 - **Google Translate vs. Gemini AI**:
   - **Google Translate**: Works immediately out of the box with **zero setup / no API key**, using smart batching and automatic rate-limit protection (plus optional Google Cloud Translation v2 API key support).
   - **Gemini AI**: Context-aware cinema/OTT subtitle translation supporting **Gemini 3.5 Flash-Lite**, **Gemini 3.7 Flash**, **Gemini 2.5 Flash**, **Gemini 2.5 Pro**, or custom model IDs, plus custom translation style instructions.
-- **Multi-Language & Hinglish Support**:
-  - Translate to **Hindi (Devanagari)**, **Hinglish (Devanagari)**, **Hinglish (Romanized English script)**, English, Spanish, French, German, Japanese, Korean, Chinese, Arabic, Tamil, Telugu, Bengali, Marathi, Gujarati, Punjabi, Urdu, and more.
+- **All 250+ Google Translate Languages & Hinglish Support**:
+  - Searchable **From** & **To** language picker supporting **Auto Detect**, all **250 Google Translate languages** (from Afrikaans and Arabic to Bhojpuri, Chinese Simplified/Traditional, Japanese, Korean, Tamil, Telugu, Urdu, Yoruba, Zulu, etc.), plus **Hindi (Devanagari)**, **Hinglish (Devanagari)**, and **Hinglish (Romanized English script)**.
 - **Interactive Subtitle Editor**:
   - Edit timestamps (`Start` / `End`), original dialogue, and translations inline.
   - Live search, filter (**All**, **Untranslated**, **Translated**), **Find & Replace**, **Add / Delete cues**, **Shift Timestamps (`+/- ms`)**, chronological **Sort**, and selective **Re-translate**.
