@@ -1,6 +1,6 @@
-# LuminaSub — Subtitle Extractor & Dual-Engine AI Translator (Windows `.exe`)
+# LuminaSub — Subtitle Extractor & Multi-Engine AI Translator (Windows `.exe`)
 
-**LuminaSub** (`subtitle-translator-rust.exe`) is a lightweight, fast Windows desktop application for **extracting embedded subtitle tracks from videos** and **translating subtitles** using either **Google Translate** (free, no API key required) or **Google Gemini AI** (`gemini-3.5-flash-lite`, `gemini-3.7-flash`, `gemini-2.5-flash`, `gemini-2.5-pro`, and custom models), wrapped in a modern frosted **Glassmorphism UI**.
+**LuminaSub** (`subtitle-translator-rust.exe`) is a lightweight, fast Windows desktop application for **extracting embedded subtitle tracks from videos** and **translating subtitles** using **Google Translate** (free, no API key required), **Google Gemini AI**, **OpenAI ChatGPT**, **Anthropic Claude**, or **Alibaba Qwen**, wrapped in a modern frosted **Glassmorphism UI**.
 
 ---
 
@@ -24,9 +24,12 @@
   - Inspects `.mp4`, `.mkv`, `.avi`, `.mov`, `.webm`, `.m4v`, `.ts`, and `.flv` containers using `FFprobe` to detect all embedded subtitle streams (`subrip`, `ass`, `ssa`, `webvtt`, `mov_text`, etc.) with **Language**, **Codec**, **Default / Forced**, and **Text vs. Bitmap** badges.
   - Extracts text-based subtitle streams directly without decoding video frames or running slow OCR.
   - Also supports dragging & dropping or importing external `.srt` and `.vtt` files directly.
-- **Google Translate vs. Gemini AI**:
+- **5 Translation Engines (Google Translate, Gemini, ChatGPT, Claude & Qwen)**:
   - **Google Translate**: Works immediately out of the box with **zero setup / no API key**, using smart batching and automatic rate-limit protection (plus optional Google Cloud Translation v2 API key support).
-  - **Gemini AI**: Context-aware cinema/OTT subtitle translation supporting **Gemini 3.5 Flash-Lite**, **Gemini 3.7 Flash**, **Gemini 2.5 Flash**, **Gemini 2.5 Pro**, or custom model IDs, plus custom translation style instructions.
+  - **Gemini AI**: Supports `gemini-3.5-flash-lite`, `gemini-3.7-flash`, `gemini-2.5-flash`, `gemini-2.5-pro`, or custom models.
+  - **ChatGPT (OpenAI)**: Supports `gpt-4o-mini`, `gpt-4.1-mini`, `gpt-4.1`, `gpt-5-mini`, `gpt-5`, or any OpenAI-compatible Base URL.
+  - **Claude (Anthropic)**: Supports `claude-3-5-haiku-latest`, `claude-sonnet-4-5`, `claude-sonnet-4-6`, `claude-sonnet-5-5`, `claude-haiku-5-5`, or custom models.
+  - **Qwen (Alibaba DashScope)**: Supports `qwen-plus`, `qwen-turbo`, `qwen-max`, `qwen3.6-flash`, `qwen3.7-plus`, `qwen3.8-max`, with International (Singapore) & China (Beijing) endpoints.
 - **All 250+ Google Translate Languages & Hinglish Support**:
   - Searchable **From** & **To** language picker supporting **Auto Detect**, all **250 Google Translate languages** (from Afrikaans and Arabic to Bhojpuri, Chinese Simplified/Traditional, Japanese, Korean, Tamil, Telugu, Urdu, Yoruba, Zulu, etc.), plus **Hindi (Devanagari)**, **Hinglish (Devanagari)**, and **Hinglish (Romanized English script)**.
 - **Interactive Subtitle Editor**:
@@ -54,10 +57,10 @@
 - **From a Video**: Drag and drop your video onto the dropzone (or click **Browse**). Pick a text track in the left **Subtitle Tracks** panel and click **Extract Selected Subtitles**.
 - **From an SRT / VTT File**: Drag and drop `.srt` or `.vtt` directly onto the app, or click **Import External SRT / VTT**.
 
-### Step 3: Translate (Google Translate or Gemini AI)
+### Step 3: Translate (Google, Gemini, ChatGPT, Claude, or Qwen)
 1. In the bottom dock, pick your engine:
-   - **Google Translate** — ready immediately with no API key.
-   - **Gemini AI** — open **⚙️ Settings → Gemini AI**, paste your Gemini API key (`AIza...`), select a model (default: `gemini-3.5-flash-lite`), click **Test Gemini Connection**, and save.
+   - **Google** — ready immediately with no API key.
+   - **Gemini / ChatGPT / Claude / Qwen** — open **⚙️ Settings**, pick the provider tab, paste your API key, choose a model (or enter a custom model / Base URL), click **Test Connection**, and save. You can also switch models anytime from the bottom bar dropdown.
 2. Choose **From** language (e.g., `Auto Detect` or `English`) and **To** language (e.g., `Hindi`, `Hinglish`, etc.).
 3. Set **Batch** size (`1–200` cues) if desired.
 4. Click **Translate All** (or **Missing Only** to resume/fill empty cues).
